@@ -1,6 +1,6 @@
 # Casos de Uso
 
-![diagrama de casos de uso](https://github.com/user-attachments/assets/70ff1c58-8b74-4a76-bdc1-c09c9bd78019)
+![image](https://github.com/user-attachments/assets/88b49ecd-c15d-49f4-8392-bb45b2b7f57f)
 
 # Classes
 
