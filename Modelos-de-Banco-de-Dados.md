@@ -1,10 +1,10 @@
 # Conceitual
 
-![modelagem_conceitual](https://github.com/user-attachments/assets/92e38a12-1890-4ca0-b644-165d96888b4a)
+![modelagem_conceitual](https://github.com/user-attachments/assets/358f28b8-30cd-45aa-a24b-11612c0d8cf0)
 
 # Lógica
 
-![modelagem_logica](https://github.com/user-attachments/assets/bb486e02-a34d-450d-a153-6748a2a9e0be)
+![modelagem_logica](https://github.com/user-attachments/assets/2e11a1d2-1c6b-42ba-8506-55ec1cc23c6d)
 
 # Física
 
@@ -13,19 +13,29 @@
 `CREATE TABLE usuario(`  
 `id INT PRIMARY KEY AUTO_INCREMENT,`  
 `nome VARCHAR(100) NOT NULL,`  
-`usuario VARCHAR(20) NOT NULL,`  
+`usuario VARCHAR(20) NOT NULL UNIQUE,`  
 `senha VARCHAR(100) NOT NULL,`  
 `email VARCHAR(100) NOT NULL`  
+`);`  
+`CREATE TABLE categoria(`  
+`id INT PRIMARY KEY AUTO_INCREMENT,`  
+`nome VARCHAR(20) NOT NULL UNIQUE`  
+`);`  
+`CREATE TABLE receita(`  
+`id INT PRIMARY KEY AUTO_INCREMENT,`  
+`texto VARCHAR(500) UNIQUE`  
 `);`  
 `CREATE TABLE postagem(`  
 `id INT PRIMARY KEY AUTO_INCREMENT,`  
 `id_usuario INT NOT NULL,`  
+`id_categoria INT NOT NULL,`  
 `foto VARCHAR(255) NOT NULL,`  
 `legenda VARCHAR(50),`  
-`receita VARCHAR(1000),`  
-`categoria VARCHAR(20) NOT NULL,`  
+`id_receita INT,`  
 `data_postagem DATE DEFAULT(NOW()),`  
 `FOREIGN KEY (id_usuario) REFERENCES usuario(id)`  
+`FOREIGN KEY (id_categoria) REFERENCES categoria(id),`  
+`FOREIGN KEY (id_receita) REFERENCES receita(id)`  
 `);`  
 `CREATE TABLE comentario(`  
 `id INT PRIMARY KEY AUTO_INCREMENT,`  
@@ -44,3 +54,77 @@
 `FOREIGN KEY (id_usuario) REFERENCES usuario(id),`  
 `FOREIGN KEY (id_postagem) REFERENCES postagem(id)`  
 `);`  
+  
+`/* Usuario pesquisa por uma categoria de comida específica */`  
+`/* trocar teste por categoria buscada */`  
+`SELECT p.*, cat.nome`  
+`FROM postagem p`  
+`INNER JOIN categoria cat`  
+`ON p.id_categoria=cat.id`  
+`WHERE cat.nome='teste';`  
+`/* Usuario pesquisa por um nome ou arroba de um usuário */`  
+`/* trocar teste por palavra buscada */`  
+`SELECT * FROM usuario`  
+`WHERE usuario.nome LIKE '%teste%' OR usuario.usuario LIKE '%teste%';`  
+`/* Usuario clica na foto e expandir */`  
+`/* trocar 1 por id da foto clicada */`  
+`SELECT * FROM postagem`  
+`WHERE id=1;`  
+`/* Usuario curte postagem */`  
+`/* trocar 1 por id do usuario que curtiu */`  
+`/* trocar 2 por id da postagem curtida */`  
+`/* RECADO PRO BACK-END: isso só pode acontecer se essa combinação de id_usuario e id_postagem não existir na tabela curtida ainda */`  
+`INSERT INTO curtida(id_usuario,id_postagem)`  
+`VALUES(1,2);`  
+`/* Usuario vê suas curtidas */`  
+`/* trocar 1 por id do usuario que quer ver as curtidas */`  
+`SELECT * FROM curtida`  
+`WHERE id_usuario=1;`  
+`/* Usuario remove curtida de postagem */`  
+`/* trocar 1 por id da curtida a ser removida */`  
+`DELETE FROM curtida`  
+`WHERE id=1;`  
+`/* Usuario comenta em postagem */`  
+`/* trocar 1 por id do usuario que comentou */`  
+`/* trocar 2 por id da postagem comentada */`  
+`/* trocar teste por texto do comentario */`  
+`INSERT INTO comentario(id_usuario,id_postagem,texto)`  
+`VALUES(1,2,'teste');`  
+`/* Usuario clica para ver comentários de uma postagem */`  
+`/* trocar 1 por id da postagem que vai ter seus comentarios exibidos */`  
+`SELECT * FROM comentario`  
+`WHERE id_postagem = 1;`  
+`/* Usuario posta foto sem legenda ou receita */`  
+`/* trocar 1 por id do usuario que postou */`  
+`/* trocar 2 por id da categoria da postagem */`  
+`INSERT INTO postagem(id_usuario,id_categoria,foto)`  
+`VALUES(1,2,'caminho');`  
+`/* Usuario posta foto com legenda, mas sem receita */`  
+`/* trocar 1 por id do usuario que postou */`  
+`/* trocar 2 por id da categoria da postagem */`  
+`/* trocar teste-legenda pela legenda postada */`  
+`INSERT INTO postagem(id_usuario,id_categoria,foto,legenda)`  
+`VALUES(1,2,'outro-caminho','teste-legenda');`  
+`/* Usuario posta foto com receita, mas sem legenda */`  
+`/* trocar teste-receita por receita */`  
+`/* trocar 1 por id do usuario que postou */`  
+`/* trocar 2 por id da categoria da postagem */`  
+`/* trocar 3 por id da receita da postagem */`  
+`INSERT INTO receita(texto)`  
+`VALUES('teste-receita');`  
+`INSERT INTO postagem(id_usuario,id_categoria,foto,id_receita)`  
+`VALUES(1,2,'outro-caminho',3);`  
+`/* Usuario posta foto com legenda e receita */`  
+`/* trocar teste-receita por receita */`  
+`/* trocar 1 por id do usuario que postou */`  
+`/* trocar 2 por id da categoria da postagem */`  
+`/* trocar teste-legenda pela legenda postada */`  
+`/* trocar 3 por id da receita da postagem */`  
+`INSERT INTO receita(texto)`  
+`VALUES('teste-receita');`  
+`INSERT INTO postagem(id_usuario,id_categoria,foto,legenda,id_receita)`  
+`VALUES(1,2,'outro-caminho','teste-legenda',3);`  
+`/* Usuario clica para ver receita de uma postagem */`  
+`/* trocar 1 por id_receita da postagem clicada */`  
+`SELECT texto FROM receita`  
+`WHERE id=1;`  
