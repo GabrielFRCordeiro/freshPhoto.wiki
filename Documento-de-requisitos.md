@@ -28,6 +28,8 @@
 
 1. Portabilidade: o sistema inicialmente será feito apenas para dispositivos móveis, se expandindo futuramente para diversos tipos de telas
 2. Segurança: quando um login suspeito for realizado, um email será enviado para o endereço cadastrado para aquele usuário
+3. Segurança: a senha do usuário deve conter 8 caracteres, com pelo menos 1 letra maiúscula, 1 letra minúscula, 1 número e 1 caracter especial
+4. Segurança: para prevenção de plágios, um usuário não pode postar uma receita igual a outra já postada
 
 # Restrições
 
