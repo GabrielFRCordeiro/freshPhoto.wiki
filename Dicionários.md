@@ -19,3 +19,18 @@ Data do comentário | data_comentario | timestamp | Data e horário de quando o 
 ID da curtida | id / id_curtida | int | Número para identificar diferentes curtidas no sistema | 001-999 | não |  
 Data da curtida | data_curtida | timestamp | Data e horário de quando a curtida foi realizada |   | não |  
 Texto da receita | texto | varchar | Texto da receita de uma foto postada |   | sim |  
+
+
+# Dicionário de ids
+
+Id | Descrição | Tag | Telas
+-- | -- | -- | --
+t_field_login | Entrada de usuario ou email | input | Login
+t_field_senha | Entrada de senha | input | Login, Cadastrar
+btn_login | Envio de formulário | button | Entrar, Login
+t_field_nome | Entrada de nome | input | Cadastrar
+t_field_usuario | Entrada de usuario | input | Cadastrar
+t_field_senha | Entrada de senha | input | Cadastrar
+t_field_email | Entrada de email | input | Cadastrar
+btn_cadastrar | Envio de formulário | button | Entrar, Cadastrar
+btn_voltar | Volta para tela anterior | button | Login, Cadastrar
