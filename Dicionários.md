@@ -35,3 +35,6 @@ t_field_usuario | Entrada de usuario | input | Cadastrar
 t_field_senha | Entrada de senha | input | Cadastrar
 t_field_email | Entrada de email | input | Cadastrar
 btn_cadastrar | Envio de formulário de cadastro | button | Cadastrar
+user_img | Imagem de perfil do usuario | img | Perfil
+user_nome | Nome real do usuario | h2 | Perfil
+user_usuario | Nome de usuario do usuario | p | Perfil
