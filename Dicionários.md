@@ -25,12 +25,13 @@ Texto da receita | texto | varchar | Texto da receita de uma foto postada |   |
 
 Id | Descrição | Tag | Telas
 -- | -- | -- | --
+form_login | Formulario de login de usuario | form | Login
 t_field_login | Entrada de usuario ou email | input | Login
 t_field_senha | Entrada de senha | input | Login, Cadastrar
-btn_login | Envio de formulário | button | Entrar, Login
+btn_login | Envio de formulário de login | button | Login
+form_cadastrar | Formulario de cadastro de usuario | form | Cadastrar
 t_field_nome | Entrada de nome | input | Cadastrar
 t_field_usuario | Entrada de usuario | input | Cadastrar
 t_field_senha | Entrada de senha | input | Cadastrar
 t_field_email | Entrada de email | input | Cadastrar
-btn_cadastrar | Envio de formulário | button | Entrar, Cadastrar
-btn_voltar | Volta para tela anterior | button | Login, Cadastrar
+btn_cadastrar | Envio de formulário de cadastro | button | Cadastrar
