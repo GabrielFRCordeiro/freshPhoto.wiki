@@ -130,6 +130,7 @@
 `WHERE id=1;` 
 
 `/* VIEWs para pesquisa */`
+
 `CREATE VIEW relatorio_de_usuarios AS SELECT`
 `U.nome, U.usuario, U.email, U.senha` 
 `FROM usuario U;`
