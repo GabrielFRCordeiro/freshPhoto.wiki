@@ -129,19 +129,19 @@
 `SELECT texto FROM receita`  
 `WHERE id=1;` 
 
-`/* VIEWs para pesquisa */`
-`CREATE VIEW relatorio_de_usuarios AS SELECT`
-`U.nome, U.usuario, U.email, U.senha` 
-`FROM usuario U;`
-`CREATE VIEW relatorio_de_receita AS SELECT`
-`R.texto, RU.nome`
-`FROM receita`
-`INNER JOIN usuario U`
-`ON RU.nome = U.nome;`
-`CREATE VIEW relatorio_de_postagem AS SELECT`
-`U.usuario, C.catg, P.legenda, P.data_postagem`
-`FROM postagem P`
-`INNER JOIN categoria C`
-`INNER JOIN usuario U`
-`ON C.catg = C.id`
-`ON U.usuario = U.id;`
+'`/* VIEWs para pesquisa */`'
+'`CREATE VIEW relatorio_de_usuarios AS SELECT`'
+'`U.nome, U.usuario, U.email, U.senha` '
+'`FROM usuario U;`'
+'`CREATE VIEW relatorio_de_receita AS SELECT`'
+'`R.texto, RU.nome`'
+'`FROM receita`'
+'`INNER JOIN usuario U`'
+'`ON RU.nome = U.nome;`'
+'`CREATE VIEW relatorio_de_postagem AS SELECT`'
+'`U.usuario, C.catg, P.legenda, P.data_postagem`'
+'`FROM postagem P`'
+'`INNER JOIN categoria C`'
+'`INNER JOIN usuario U`'
+'`ON C.catg = C.id`'
+'`ON U.usuario = U.id;`'
