@@ -131,7 +131,7 @@
 
 `/* VIEWs para pesquisa */`
 
-`CREATE VIEW relatorio_de_usuarios AS SELECT`
+´CREATE VIEW relatorio_de_usuarios AS SELECT´
 `U.nome, U.usuario, U.email, U.senha` 
 `FROM usuario U;`
 `CREATE VIEW relatorio_de_receita AS SELECT`
