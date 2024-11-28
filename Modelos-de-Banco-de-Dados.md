@@ -1,10 +1,10 @@
 # Conceitual
 
-![modelagem_conceitual](https://github.com/user-attachments/assets/358f28b8-30cd-45aa-a24b-11612c0d8cf0)
+![modelagem_conceitual]![](C:\Users\jheniffer.ssantos1\Pictures\Screenshots\Captura de Tela (1).png)
 
 # Lógica
 
-![modelagem_logica](https://github.com/user-attachments/assets/2e11a1d2-1c6b-42ba-8506-55ec1cc23c6d)
+![modelagem_logica]C:\Users\jheniffer.ssantos1\Pictures\Screenshots\Captura de Tela (2).png
 
 # Física
 
@@ -15,7 +15,8 @@
 `nome VARCHAR(100) NOT NULL,`  
 `usuario VARCHAR(20) NOT NULL UNIQUE,`  
 `senha VARCHAR(100) NOT NULL,`  
-`email VARCHAR(100) NOT NULL`  
+`email VARCHAR(100) NOT NULL`
+`foto VARCHAR(255) NOT NULL`
 `);`  
 `CREATE TABLE categoria(`  
 `id INT PRIMARY KEY AUTO_INCREMENT,`  
