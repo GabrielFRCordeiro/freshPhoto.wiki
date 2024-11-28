@@ -1,10 +1,12 @@
 # Conceitual
 
-![modelagem_conceitual]![](C:\Users\jheniffer.ssantos1\Pictures\Screenshots\Captura de Tela (1).png)
+![modelagem_conceitual](https://github.com/user-attachments/assets/ac237881-77a2-444c-8771-df683705cd45)
+
 
 # Lógica
 
-![modelagem_logica]C:\Users\jheniffer.ssantos1\Pictures\Screenshots\Captura de Tela (2).png
+![modelagem_logica](https://github.com/user-attachments/assets/e8d98fa7-e5b7-4cd4-a9e5-0fae0345d115)
+
 
 # Física
 
