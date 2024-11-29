@@ -157,20 +157,31 @@
 `CREATE VIEW get_login AS SELECT`  
 `usuario, email FROM usuario;`  
   
-delimiter //`  
+`/*Criando procedures*/`  
+`delimiter //`  
   
-CREATE PROCEDURE login()`  
-BEGIN`  
-	SELECT usuario, email, senha FROM usuario;`  
-END //`  
+`CREATE PROCEDURE login()`  
+`BEGIN`  
+`	SELECT usuario, email, senha FROM usuario;`  
+`END //`  
   
-delimiter ;`  
+`delimiter ;`  
   
-delimiter //`  
+`delimiter //`  
   
-CREATE PROCEDURE cadastrar()`  
-BEGIN`  
-	SELECT usuario, email FROM usuario;`  
-END //`  
+`CREATE PROCEDURE cadastrar()`  
+`BEGIN`  
+`	SELECT usuario, email FROM usuario;`  
+`END //`  
   
-delimiter ;`  
+`delimiter ;`  
+  
+`delimiter //`  
+  
+`CREATE PROCEDURE perfil()`  
+`BEGIN`  
+`	SELECT nome, usuario, foto FROM usuario;`  
+`END //`  
+  
+`delimiter ;`  
+  
