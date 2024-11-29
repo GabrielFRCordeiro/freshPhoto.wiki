@@ -150,3 +150,9 @@
 `INNER JOIN usuario U`  
 `ON C.catg = C.id`  
 `ON U.usuario = U.id;`  
+  
+`CREATE VIEW get_cadastro AS SELECT`  
+`usuario, email, senha FROM usuario;`  
+  
+`CREATE VIEW get_login AS SELECT`  
+`usuario, email FROM usuario;`
