@@ -8,4 +8,10 @@
 
 # Sequencia
 
-![Diagrama de Sequencia](https://github.com/user-attachments/assets/1ca31f1c-a44f-41d3-b472-c4aa217536ae)
+## Login
+
+![Diagrama de Sequencia de Login](https://github.com/user-attachments/assets/1ca31f1c-a44f-41d3-b472-c4aa217536ae)
+
+## Postagem
+
+![Diagram de Sequencia de Postagem](https://github.com/user-attachments/assets/c01c2d8f-10a0-4fc3-848c-96b25db91f67)
