@@ -14,4 +14,4 @@
 
 ## Postagem
 
-![Diagram de Sequencia de Postagem](https://github.com/user-attachments/assets/c01c2d8f-10a0-4fc3-848c-96b25db91f67)
+![Diagrama de Sequencia de Postagem](https://github.com/user-attachments/assets/75d85bf6-5f6f-43f5-932b-9d049a7a93aa)
