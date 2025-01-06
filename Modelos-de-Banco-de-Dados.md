@@ -18,7 +18,8 @@
 `usuario VARCHAR(20) NOT NULL UNIQUE,`  
 `senha VARCHAR(100) NOT NULL,`  
 `email VARCHAR(100) NOT NULL UNIQUE,`  
-`foto VARCHAR(255)`  
+`foto VARCHAR(255)` 
+`imagem_perfil VARCHAR(255)` 
 `);`  
 `CREATE TABLE categoria(`  
 `id INT PRIMARY KEY AUTO_INCREMENT,`  
