@@ -20,6 +20,8 @@
 `email VARCHAR(100) NOT NULL UNIQUE,`  
 `foto VARCHAR(255)` 
 `imagem_perfil VARCHAR(255)` 
+`status_usuario ENUM('ativo', 'inativo'),` 
+ `data_atualizacao TIMESTAMP DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP` 
 `);`  
 `CREATE TABLE categoria(`  
 `id INT PRIMARY KEY AUTO_INCREMENT,`  
