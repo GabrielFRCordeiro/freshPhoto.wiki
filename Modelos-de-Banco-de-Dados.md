@@ -194,8 +194,123 @@
   
 `CREATE PROCEDURE perfil()`  
 `BEGIN`  
-`	SELECT nome, usuario, foto FROM usuario;`  
+`SELECT nome, usuario, foto FROM usuario;`  
 `END //`  
   
 `delimiter ;`  
+`DELIMITER $$`
+`CREATE PROCEDURE obterImagensSeguido(`
+`IN usuario_id INT`
+`)`
+`BEGIN`
+`SELECT i.id AS imagem_id,` 
+`i.caminho_imagem,` 
+`u.id AS usuario_id,` 
+`u.nome`
+`FROM imagem i`
+`INNER JOIN usuario u ON i.usuario_id = u.id`
+`INNER JOIN seguindo s ON s.seguido_id = u.id`
+`WHERE s.seguido_id = usuario_id`
+`ORDER BY i.data_upload DESC;`
+`***`
+`END $$`
+`DELIMITER ;`
+`CALL obterImagensSeguido(id_usuario);` 
+`DELIMITER $$`
+`CREATE PROCEDURE atualizarImagemPerfil(`
+`IN p_usuario_id INT,`
+`IN p_caminho_imagem VARCHAR(255)`
+`)`
+`BEGIN`   
+`IF EXISTS (SELECT 1 FROM usuario WHERE id = p_usuario_id) THEN`
+`UPDATE usuario`
+`SET imagem_perfil = p_caminho_imagem`
+`WHERE id = p_usuario_id;`
+`ELSE` 
+`SIGNAL SQLSTATE '45000'`
+`SET MESSAGE_TEXT = 'Usuário não encontrado.';`
+`END IF;`
+`END $$`
+`DELIMITER ;`
+`CALL atualizarImagemPerfil(1,"");`
+`DELIMITER $$`
+`CREATE PROCEDURE atualizarNomePerfil(`
+`IN p_usuario_id INT,`
+`IN p_novo_nome VARCHAR(100)`
+`)`
+`BEGIN`   
+`IF EXISTS (SELECT 1 FROM usuario WHERE id = p_usuario_id) THEN`       
+`UPDATE usuario`
+`SET nome = p_novo_nome`
+`WHERE id = p_usuario_id;`
+`ELSE`      
+`SIGNAL SQLSTATE '45000'`
+`SET MESSAGE_TEXT = 'Usuário não encontrado.';`
+`END IF;`
+`END $$`
+`DELIMITER ;`
+`DELIMITER //`
+`CREATE PROCEDURE AtualizarUsuario(`
+`IN p_id_usuario INT,`
+`IN p_nome VARCHAR(100),`
+`IN p_email VARCHAR(150),`
+`IN p_status ENUM('ativo', 'inativo')`
+`)`
+`BEGIN`
+`UPDATE usuario`
+`SET` 
+`nome = p_nome,`
+`email = p_email,`
+`status_usuario = p_status,`
+`WHERE id_usuario = p_id_usuario;`
+`END //`
+`DELIMITER ;`
+`CALL AtualizarUsuario(1);`
+`SELECT * FROM usuario WHERE id_usuario = 1;`
+`DELIMITER //`
+`CREATE PROCEDURE AtualizarEmail(`
+`IN p_id_usuario INT,`
+`IN p_novo_email VARCHAR(150)`
+`)`
+`BEGIN`
+`UPDATE usuario`
+`SET email = p_novo_email,`
+`WHERE id_usuario = p_id_usuario;`
+`END //`
+`DELIMITER ;`
+`CALL AtualizarEmail(1);`
+`SELECT id_usuario, email, id_usuario = 1;`
+`DELIMITER //`
+`CREATE PROCEDURE AtualizarSenha(`
+`IN p_id_usuario INT,`
+`IN p_nova_senha VARCHAR(255)`
+`)`
+`BEGIN`
+`UPDATE usuario`
+`ET senha = SHA2(p_nova_senha, 256),` 
+`HERE id_usuario = p_id_usuario;`
+`END //`
+`DELIMITER ;`
+`CALL AtualizarSenha(1);`
+`SELECT id_usuario FROM usuario WHERE id_usuario = 1;` 
+`DELIMITER //`
+`CREATE PROCEDURE ApagarContaUsuario(`
+`IN p_id_usuario INT`
+`)`
+`BEGIN` 
+`IF EXISTS (SELECT 1 FROM usuario WHERE id_usuario = p_id_usuario) THEN`
+`DELETE FROM usuario`
+`WHERE id_usuario = p_id_usuario;`
+`SELECT CONCAT('usuário com id ', p_id_usuario, ' foi excluido.');`
+`ELSE`
+`SELECT CONCAT('usuário com id', p_id_usuario, ' não tem.');`
+`END IF;`
+`END //`
+`DELIMITER ;`
+`CALL ApagarContaUsuario(1);`
+`SELECT * FROM usuario WHERE id_usuario = 1;`
+
+
+
+
   
