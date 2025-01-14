@@ -19,13 +19,8 @@
 `senha VARCHAR(100) NOT NULL,`  
 `email VARCHAR(100) NOT NULL UNIQUE,`  
 `foto VARCHAR(255)` 
-
 `imagem_perfil VARCHAR(255)`
-
-`status_usuario ENUM('ativo', 'inativo'),` 
-
-`data_atualizacao TIMESTAMP DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP` 
-
+`status_usuario ENUM('ativo', 'inativo'),`  
 `);`  
 `CREATE TABLE categoria(`  
 `id INT PRIMARY KEY AUTO_INCREMENT,`  
@@ -65,20 +60,18 @@
 `FOREIGN KEY (id_postagem) REFERENCES postagem(id)`  
 `);`  
 `CREATE TABLE imagens (`
-    `id INT AUTO_INCREMENT PRIMARY KEY,`
-    `usuario_id INT,`
-    `caminho_imagem VARCHAR(255),`
-    `FOREIGN KEY (usuario_id) REFERENCES usuario(id)`
+`id INT AUTO_INCREMENT PRIMARY KEY,`
+`usuario_id INT,`
+`caminho_imagem VARCHAR(255),`
+`FOREIGN KEY (usuario_id) REFERENCES usuario(id)`
 `);`
-
 `CREATE TABLE seguindo (`
-    `id INT AUTO_INCREMENT PRIMARY KEY,`
-    `seguidor_id INT,`
-    `seguido_id INT,`
-    `FOREIGN KEY (seguido_id) REFERENCES usuario(id),`
-    `FOREIGN KEY (seguido_id) REFERENCES usuario(id)`
-	`);`
-  
+`id INT AUTO_INCREMENT PRIMARY KEY,`
+`seguido_id INT,`
+`seguido_id INT,`
+`FOREIGN KEY (seguido_id) REFERENCES usuario(id),`
+`FOREIGN KEY (seguido_id) REFERENCES usuario(id)`
+`);` 
 `/* Usuario pesquisa por uma categoria de comida específica */`  
 `/* trocar teste por categoria buscada */`  
 `SELECT p.*, cat.nome`  
