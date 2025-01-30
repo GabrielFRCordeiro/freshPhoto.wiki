@@ -1,5 +1,5 @@
 ## Entrar
-![Desktop - Entrar](https://github.com/user-attachments/assets/4f04bf1d-ada5-4e1c-94f4-78c5f12de993)
+![Desktop - Entrar](https://github.com/user-attachments/assets/14f73df7-b378-4c03-b92e-d8012340587c)
 
 ## Login
 ![Desktop - Login](https://github.com/user-attachments/assets/66b16d54-ef8b-43c4-a8f7-f921017a5d4c)
