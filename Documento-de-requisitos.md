@@ -13,11 +13,12 @@
 # Requisitos não-funcionais
 
 1. Portabilidade: o sistema será feito para diversos tipos de telas
-2. Segurança: para prevenção de plágios, um usuário não pode postar uma receita igual a outra já postada
+2. Segurança: as senhas devem conter no mínimo 8 caracteres, incluindo pelo menos 1 letra maiúscula, 1 letra minúscula e 1 número
 
 # Restrições
 
 1. Prazo do protótipo: 03/12
 2. Prazo do projeto: fevereiro/2025
 3. O banco de dados será relacional, feito em MySQL
-4. O front-end será feito com ReactJS
+4. O front-end será feito sem frameworks ou bibliotecas
+5. O back-end será feito em python, com Flask
