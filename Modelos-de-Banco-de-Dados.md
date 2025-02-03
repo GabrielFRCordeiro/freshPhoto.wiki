@@ -1,6 +1,6 @@
 # Conceitual
 
-![modelagem_conceitual](https://github.com/user-attachments/assets/ac237881-77a2-444c-8771-df683705cd45)
+![modelagem_conceitual](https://github.com/user-attachments/assets/5fa2ce1c-03f9-444d-9d3d-7aedd137eb49)
 
 
 # Lógica
