@@ -19,18 +19,24 @@ ID do usuário seguido | seguido_id | int | Número para identificar usuário se
 
 # Dicionário de ids
 
+
 Id | Descrição | Tag | Telas
 -- | -- | -- | --
-form_login | Formulario de login de usuario | form | Login
-t_field_login | Entrada de usuario ou email | input | Login
-t_field_senha | Entrada de senha | input | Login, Cadastrar
-btn_login | Envio de formulário de login | button | Login
+btn_cadastrar | Envio de formulário de cadastro | button | Cadastrar, Home, Outro Perfil, Perfil, Seguindo
+btn_login | Envio de formulário de login | button | Login, Home, Outro Perfil, Perfil, Seguindo
+btn_voltar | Volta para página anterior | button | Cadastrar, Desenvolvimento, Login, Minha Conta
 form_cadastrar | Formulario de cadastro de usuario | form | Cadastrar
-t_field_nome | Entrada de nome | input | Cadastrar
-t_field_usuario | Entrada de usuario | input | Cadastrar
-t_field_senha | Entrada de senha | input | Cadastrar
+form_login | Formulario de login de usuario | form | Login
+img_preview | Exibe imagem inserida em input | img, div | Cadastrar, Perfil
+modal_config_nav | Exibe configurações na navegação | div | Home, Outro Perfil, Perfil, Seguindo
+modal_entrar_nav | Exibe botões de entrar na navegação | div | Home, Outro Perfil, Perfil, Seguindo
+parallax | Adição de parallax no fundo | div | Cadastrar, Desenvolvimento, Home, Login, Minha Conta, Outro Perfil, Perfil, Seguindo
 t_field_email | Entrada de email | input | Cadastrar
-btn_cadastrar | Envio de formulário de cadastro | button | Cadastrar
-user_img | Imagem de perfil do usuario | img | Perfil
-user_nome | Nome real do usuario | h2 | Perfil
-user_usuario | Nome de usuario do usuario | p | Perfil
+t_field_login | Entrada de usuario ou email | input | Login
+t_field_nome | Entrada de nome | input | Cadastrar
+t_field_receita | Entrada de receita | input | Perfil
+t_field_senha | Entrada de senha | input | Login, Cadastrar, Minha Conta
+t_field_usuario | Entrada de usuario | input | Cadastrar
+user_img | Imagem de perfil do usuario | img | Cadastrar, Minha Conta, Outro Perfil, Perfil
+user_nome | Nome real do usuario | h2 | Minha Conta, Outro Perfil, Perfil
+user_usuario | Nome de usuario do usuario | p | Minha Conta, Outro Perfil, Perfil
