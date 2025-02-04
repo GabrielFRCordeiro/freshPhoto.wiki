@@ -1,39 +1,43 @@
-## Entrar
+# Entrar
 ![Desktop - Entrar](https://github.com/user-attachments/assets/14f73df7-b378-4c03-b92e-d8012340587c)
 
-## Login
-![Desktop - Login](https://github.com/user-attachments/assets/66b16d54-ef8b-43c4-a8f7-f921017a5d4c)
+# Login
+![image](https://github.com/user-attachments/assets/5f051e4b-0cc6-4926-bebc-46510648660e)
 
-## Cadastrar
-![Desktop  - Cadastrar](https://github.com/user-attachments/assets/37434d8a-4496-406f-b3a3-e37bc5058337)
+# Cadastrar
+![image](https://github.com/user-attachments/assets/de79efa9-dd33-43b6-97c0-d261c9d3c832)
 
-## Cadastrado
+# Home com Login
+![image](https://github.com/user-attachments/assets/e53463c5-1e8f-411c-bc8f-e94ff6bf7612)
 
-## Em Desenvolvimento
-![Desktop - Em desenvolvimento](https://github.com/user-attachments/assets/b0b07780-9f44-4623-b494-1f6a25abdb60)
+# Home sem login
+![image](https://github.com/user-attachments/assets/505f4c45-3d91-4594-a0a3-f45ec6fadb55)
 
-## Home
-![Desktop - Home](https://github.com/user-attachments/assets/b0abd0c9-485c-4a88-ac33-fefe1e527ffe)
+# Home com modal receita
+![image](https://github.com/user-attachments/assets/f17e9bc0-6bbc-4bd3-8cba-18a0b4f19b02)
 
-## Pop-up sem comentários
-![Desktop - pop-up sem comentários](https://github.com/user-attachments/assets/9cd75dbe-4295-4308-bc34-94893fe2fa7c)
+# Seguindo
+## Sem seguir ninguém
+![image](https://github.com/user-attachments/assets/54c56871-ed28-4f5b-9cfc-9f217dcb421e)
 
-## Pop-up comentários
-![Desktop - pop-up comentários](https://github.com/user-attachments/assets/ead96dec-55d5-42c4-bd57-f806ee7af4db)
+## Seguindo outros usuários
+![image](https://github.com/user-attachments/assets/28bcaeb2-35d1-45ce-bcbe-3f7e4b106988)
 
-## Pesquisa
-![Desktop - Pesquisa](https://github.com/user-attachments/assets/f9b7cfd9-3a1f-4b76-96d6-3c6a4566fca2)
+# Perfil
+![image](https://github.com/user-attachments/assets/3da45a9d-2fb0-422f-8588-52be3d0e5fda)
 
-## Curtidas
-![Desktop - Curtidas](https://github.com/user-attachments/assets/9b16d938-5278-449f-ae06-ebf3d8c5dd1f)
+# Perfil Outro Usuário
+## Sem Seguir
+![image](https://github.com/user-attachments/assets/c4cee36f-e402-43ab-bffb-892ceb7a2eb1)
 
-## Perfil outro usuário
-![Desktop - Perfil outro usuário](https://github.com/user-attachments/assets/2928b012-6594-4d1d-9166-157165cc2d97)
+## Seguindo
+![image](https://github.com/user-attachments/assets/0a443415-4b02-418d-9835-d9313ddfa1d9)
 
-## Perfil usuário
-![Desktop - Perfil usuário](https://github.com/user-attachments/assets/d1735ae5-b213-44d5-a56a-a749ba6759e8)
+# Minha Conta
+![image](https://github.com/user-attachments/assets/5ae850ec-2566-4cd7-bbbb-eacdf4c7b346)
 
-## Publicar
-![Desktop - Publicar](https://github.com/user-attachments/assets/e09b917a-53ba-4604-9179-1986dc74f16d)
+# Publicar
+![image](https://github.com/user-attachments/assets/52fcceb5-a1c4-4ea9-b5ee-772e35afa2ce)
 
-
+# Em Desenvolvimento
+![image](https://github.com/user-attachments/assets/5b4925bf-434a-4f25-8140-3c83bd099394)
