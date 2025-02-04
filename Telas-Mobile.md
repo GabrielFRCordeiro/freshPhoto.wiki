@@ -1,4 +1,5 @@
 # Entrar
+![image](https://github.com/user-attachments/assets/a1bb70b8-fc52-4a5b-a2a4-240a4ba6f057)
 
 # Login
 ![image](https://github.com/user-attachments/assets/cd4890f9-b285-44d1-8aec-23c5d0bb0ff1)
@@ -20,7 +21,7 @@
 ![image](https://github.com/user-attachments/assets/b1594005-2697-437e-b617-db221ecb52f5)
 
 # Perfil
-
+![image](https://github.com/user-attachments/assets/41c475f0-1f52-4d65-93e4-a854e8fec8f8)
 
 # Perfil outro usuario
 ## Sem seguir
